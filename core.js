@@ -71,4 +71,6 @@ function avaliar(tokens) {
   return pilha[0];
 }
 
-module.exports = { tokenizar, converterParaPosfixa, avaliar };
+if (typeof module !== "undefined") {
+  module.exports = { tokenizar, converterParaPosfixa, avaliar };
+}
